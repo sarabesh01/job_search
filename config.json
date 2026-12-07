@@ -1,0 +1,33 @@
+{
+  "infos": [
+        {
+            "job_title_keyword": "Web Scraping",
+            "job_location": "india",
+            "exp": true,
+            "filter_unwanted": true,
+            "match_keywords": ["python", "perl", "web scraping", "data extraction", "data manipulation", "data analysis", "automation", "selenium", "beautifulsoup", "scrapy", "regex", "pandas", "numpy", "etl", "mysql", "data cleaning", "data transformation", "code optimization", "json", "csv", "apis", "xml", "xpath", "sql", "docker", "git", "github", "headless browsers", "captcha solving", "proxy management", "ip rotation", "html", "css", "javascript", "css selectors", "web crawling", "browser automation", "api integration", "multi-threading", "asynchronous scraping", "dynamic content"]
+        },
+        {
+            "job_title_keyword": "Data Engineer",
+            "job_location": "india",
+            "exp": false,
+            "filter_unwanted": true,
+            "match_keywords": ["data engineer", "python", "pyspark", "spark", "sql", "aws", "azure", "gcp", "airlfow", "cloud", "snowflake", "dbt", "data build tool", "data warehousing", "date ingestion", "data ingestion", "data pipeline", "etl", "extract", "transform", "load", "databricks"]
+
+        },
+        {
+            "job_title_keyword": "Python Developer",
+            "job_location": "india",
+            "exp": true,
+            "filter_unwanted": false,
+            "match_keywords": ["Python", "Perl", "SQL", "MySQL", "Microsoft SQL Server", "MongoDB", "Aqua Data Studio", "Pandas", "NumPy", "Apache Airflow", "BeautifulSoup", "Scrapy", "Selenium", "Playwright", "lxml", "XPath", "CSS", "Tesseract", "OCR", "Django", "FastAPI", "Matplotlib", "Seaborn", "Git", "GitHub", "Docker", "Linux", "Unix", "CLI", "Putty", "Jira", "Confluence", "Backend Development"]
+        },
+        {
+            "job_title_keyword": "Dot Net Developer",
+            "job_location": "india",
+            "exp": true,
+            "filter_unwanted": true,
+            "match_keywords": ["c#", ".net", "asp.net", ".net core", "asp.net core", "asp.net mvc", "web api", "entity framework", "ef core", "linq", "ado.net", "wcf", "razor", "blazor", "sql server", "ms sql", "t-sql", "stored procedures", "azure", "azure devops", "microservices", "rest api", "restful", "json", "xml", "angular", "react", "javascript", "typescript", "html", "css", "jquery", "docker", "kubernetes", "git", "ci/cd", "unit testing", "xunit", "nunit", "design patterns", "oop", "dependency injection", "multithreading", "async", "signalr", "grpc"]
+        }
+    ]
+}

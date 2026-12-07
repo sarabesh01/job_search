@@ -1,0 +1,7 @@
+gsheet-creds.json
+naukri.py
+naukri_concurrent.py
+*.xlsx
+Cache/
+chrome_profile/
+__pycache__

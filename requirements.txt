@@ -1,0 +1,7 @@
+requests
+pandas
+scikit-learn
+gspread
+gspread-dataframe
+oauth2client
+playwright
